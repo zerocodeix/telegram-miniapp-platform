@@ -1,3 +1,4 @@
+Totalni Pocetnik ( proba )
 # Telegram Mini App Platform
 
 🚀 Professional-grade Telegram Mini App & Bot platform  
